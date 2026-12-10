@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    
+</head>
+<body>
+    <div class="wrapper w-full box-border overflow-hidden min-h-screen bg-[#43506C]">
+        <header class="header bg-[#3D619B] min-h-10">
+            <div class="tab_svg"></div>
+            <div class="nav_cont flex">
+                <ul class="nav_menu flex items-center justify-end w-full">
+                    <li class="menu_btn main" id="btnMain"><a href="#">Главная</a></li>
+                    <li class="menu_btn result" id="btnRes"><a href="#">Посмотреть результаты</a></li>
+                </ul>
+            </div>
+        </header>
+        <main class="main bg-[#43506C] w-[90vw] min-h-max mx-auto">
+            <div class="main_list">
+                <div class="input_time">
+                    <div class="container-timeStart inputForm border-4 border-[#3D619B] rounded-4xl mt-10">
+                        <label for="input_timeStart labelForm">Введи начало смены</label>
+                        <input type="time" id="timeStart">
+                        <button type="submit" class="buttonForm" id="btnTimeStart">Я пришел</button>
+                    </div>    
+                    <div class="container-timeEnd inputForm border-4 border-[#3D619B] rounded-4xl mt-10">  
+                        <label for="input_timeEnd labelForm">Введи конец смены</label>
+                        <input type="time" id="timeEnd">
+                        <button type="submit" class="buttonForm" id="btnTimeEnd">Погнал домой</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="res_list hidden" id="resList">
+                <div class="container mt-2.5 border-[2px] rounded-lg border-white max-w-min">
+                    <input type="month" id="inputDate">
+                </div>
+                <div class="container mt-2.5" id="calendar"></div>
+                <div id="resTabl"></div>
+            </div>
+
+            <div class="modal" id="modal">
+                <form id="modalForm"></form>
+            </div>
+        </main>
+        <footer class="footer"></footer>
+    </div>
+    <script src="./script.js"></script>
+</body>  
+</html>
